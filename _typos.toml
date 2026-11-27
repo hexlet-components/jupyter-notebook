@@ -1,3 +1,3 @@
 [files]
 # Сгенерировано сборкой или make docs, либо входные данные тестов.
-extend-exclude = ["**/*.ipynb"]
+extend-exclude = ["**/*.ipynb", "machine-learning-basics/SCMS_Delivery_History_Dataset.csv"]
